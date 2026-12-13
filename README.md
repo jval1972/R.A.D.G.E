@@ -1,5 +1,5 @@
 # R.A.D.G.E
-This is a command line tool for generating random levels for Doom (1993).
+This is a command line tool for generating random levels for Doom (1993). It's based on slidge.
 
 
 ## Downloads
